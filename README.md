@@ -2,13 +2,6 @@
 
 FireReach is an AI-powered autonomous GTM outreach agent that automates the workflow of SDRs by capturing live company signals, analyzing alignment with your Ideal Customer Profile (ICP), and drafting hyper-personalized outreach emails.
 
-🌐 Live Demo
-
-Frontend:
-https://firereach-frontend.netlify.app/
-
-Backend API:
-https://firereach-autonomous-outreach-engine.onrender.com/docs
 
 ## Tech Stack
 - **Backend**: FastAPI, LangChain, Groq, Serper API, Hunter.io, SMTP.
@@ -91,24 +84,6 @@ https://firereach-autonomous-outreach-engine.onrender.com/docs
 - `POST /email/test`: send a test email via SMTP (or returns mocked status)
 - `POST /companies/suggest`: returns 4–5 suggested target companies for an ICP (used by Autonomous mode selection)
 
-## Deployment
 
-**Backend (Render):**
-1. Connect your repository to Render.
-2. Create a new Web Service using the `backend` directory.
-3. Build Command: `pip install -r requirements.txt`
-4. Start Command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
-5. Add the necessary Environment Variables.
-
-**Frontend (Netlify):**
-HEAD
-1. Connect your repository to Netlify.
-2. Set the Root Directory to `frontend`.
-3.Set the **Build Command**: 
-4. Set the **Publish Directory**:
-5. Add the following **Environment Variable** in Netlify:
-6. Deploy the project.
-
-Your frontend will be available at your Netlify domain after deployment.
 
 
